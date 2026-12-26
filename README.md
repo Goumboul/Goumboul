@@ -1,5 +1,12 @@
-### Lucca Lisciati-Ghazinia
+hey, I'm Lucca 👋
 
-Student at Epitech Toulouse, focusing on PostgreSQL and database internals. Co-Host of [Database Story](https://databasestory.com). Open to internship.
+I'm a student at Epitech Toulouse and I'm really into Postgres and how databases work inside.
 
-lucca.lisciati-ghazinia@epitech.eu · [databasestory.com](https://databasestory.com) · [@LuccaLisciati](https://x.com/LuccaLisciati) · Toulouse, France
+- 🎙️ I co-host [Database Story](https://databasestory.com), where we interview database engineers
+- 🗑️ I made [dumpster](https://github.com/Goumboul/dumpster), it checks that your Postgres backups actually restore
+- 🌳 I wrote [a tiny SQLite in C](https://github.com/Goumboul/sqlite-clone-c), and you can talk to it with `psql`
+- ✍️ I write about databases, and sometimes museums, on [luccalis.com](https://luccalis.com)
+
+I'm looking for a database internship from April 2027, so come say hi:
+
+[X](https://x.com/LuccaLisciati) · [LinkedIn](https://www.linkedin.com/in/lucca-l-91b772337) · [lucca.lisciati-ghazinia@epitech.eu](mailto:lucca.lisciati-ghazinia@epitech.eu)
